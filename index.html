@@ -248,6 +248,95 @@
           </div>
         </section>
 
+        <section class="panel" id="map-section">
+          <h2>Карта: Львівська політехніка</h2>
+          <p>
+            Інтерактивна карта Google Maps головного корпусу на вул. Степана
+            Бандери, 12. Можна змінити схему відображення, поставити мітки та
+            прокласти маршрут.
+          </p>
+          <div class="map-controls">
+            <button type="button" data-map-type="m">Схема</button>
+            <button type="button" data-map-type="k">Супутник</button>
+            <button type="button" data-map-type="h">Гібрид</button>
+            <button type="button" data-map-type="p">Рельєф</button>
+            <button type="button" data-place="poly">Мітка: політехніка</button>
+            <button type="button" data-place="opera">Мітка: опера</button>
+            <button type="button" data-place="rynok">Мітка: площа Ринок</button>
+            <button type="button" id="show-route">Маршрут до Опери</button>
+          </div>
+          <p class="informer-meta" id="map-status">
+            Показано схему з міткою головного корпусу.
+          </p>
+          <iframe
+            id="google-map"
+            class="map-frame"
+            title="Карта Google Maps: Львівська політехніка"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Lviv+Polytechnic+National+University&z=16&t=m&output=embed"
+          ></iframe>
+          <h3>Панорамний перегляд місцевості</h3>
+          <iframe
+            id="google-pano"
+            class="map-frame"
+            title="Панорама Google Street View біля Львівської політехніки"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=&layer=c&cbll=49.83470,24.01380&cbp=11,40,0,0,0&output=svembed"
+          ></iframe>
+        </section>
+
+        <section class="panel" id="media-section">
+          <h2>Відео YouTube</h2>
+          <p>
+            На сторінку вбудовано відео YouTube з увімкненими субтитрами. Плеєр
+            підлаштовано під ширину блоку.
+          </p>
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/M7lc1UVf-VE?cc_load_policy=1&hl=uk"
+              title="YouTube Developers Live: Embedded Web Player Customization"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Відредагований відеоролик</h2>
+          <p>
+            Нарізка демонстраційного ролика з музичним супроводом і субтитрами.
+          </p>
+          <video id="edited-video" controls preload="metadata" poster="laptop.jpg">
+            <source src="videos/flower.mp4" type="video/mp4" />
+            <track
+              kind="subtitles"
+              src="videos/demo.uk.vtt"
+              srclang="uk"
+              label="Українська"
+              default
+            />
+            Ваш браузер не підтримує відтворення відео.
+          </video>
+          <audio id="site-audio" controls preload="metadata">
+            <source src="audio/sample3.mp3" type="audio/mpeg" />
+            Ваш браузер не підтримує відтворення аудіо.
+          </audio>
+        </section>
+
+        <section class="panel">
+          <h2>Відео Vimeo</h2>
+          <div class="video-wrap">
+            <iframe
+              src="https://player.vimeo.com/video/76979871"
+              title="The New Vimeo Player"
+              allow="autoplay; fullscreen; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </section>
+
         <section class="panel">
           <h2>Слайдер відеоматеріалів</h2>
           <div id="gallery-video" style="display: none">
@@ -288,7 +377,7 @@
         <a class="social instagram" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a class="social pinterest" href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a>
       </div>
-      <p>Навчальний проєкт, лабораторна робота № 4</p>
+      <p>Навчальний проєкт, лабораторна робота № 5</p>
     </footer>
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
@@ -297,6 +386,7 @@
     <script src="unitegallery/themes/tiles/ug-theme-tiles.js"></script>
     <script src="unitegallery/themes/slider/ug-theme-slider.js"></script>
     <script src="unitegallery/themes/video/ug-theme-video.js"></script>
+    <script src="maps.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

@@ -186,4 +186,19 @@ jQuery(function ($) {
     theme_skin: "right-thumb",
     theme_autoplay: false,
   });
+
+  const editedVideo = document.getElementById("edited-video");
+  const siteAudio = document.getElementById("site-audio");
+  if (editedVideo && siteAudio) {
+    editedVideo.addEventListener("play", function () {
+      siteAudio.currentTime = 0;
+      siteAudio.play().catch(function () {});
+    });
+    editedVideo.addEventListener("pause", function () {
+      siteAudio.pause();
+    });
+    editedVideo.addEventListener("ended", function () {
+      siteAudio.pause();
+    });
+  }
 });
