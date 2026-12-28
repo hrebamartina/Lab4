@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TechDim: інтернет-магазин</title>
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline">Новорічний розпродаж: знижки до 30%</div>
+<header>
+    <a class="logo" href="#"><img src="logo.jpg" alt="TechDim">TechDim</a>
+    <input type="search" placeholder="Я шукаю...">
+    <button>Знайти</button>
+    <span>Кошик: <b id="count">0</b></span>
+</header>
+<div class="page">
+    <aside>
+        <nav>
+            <a href="#">Ноутбуки та комп’ютери</a>
+            <a href="#">Смартфони</a>
+            <a href="#">Товари для геймерів</a>
+            <a href="#">Побутова техніка</a>
+            <a href="#">Товари для дому</a>
+            <a href="#">Спорт і захоплення</a>
+        </nav>
+    </aside>
+    <main>
+        <section class="banner">
+            <h1>Зимові пропозиції</h1>
+            <p>Купуйте частинами та заощаджуйте</p>
+        </section>
+        <h2>Найкращі пропозиції для вас</h2>
+        <div class="cards">
+            <article><div class="pic"><img src="laptop.jpg" alt="Lenovo IdeaPad Slim 15.6&quot;"></div><h3>Lenovo IdeaPad Slim 15.6"</h3><s>27 999 ₴</s><strong>23 999 ₴</strong><button class="buy">Купити</button></article>
+            <article><div class="pic"><img src="phone-ultra.jpg" alt="Samsung Galaxy S26 Ultra"></div><h3>Samsung Galaxy S26 Ultra</h3><s>54 999 ₴</s><strong>49 999 ₴</strong><button class="buy">Купити</button></article>
+            <article><div class="pic"><img src="phone-a07.jpg" alt="Samsung Galaxy A07"></div><h3>Samsung Galaxy A07</h3><s>9 999 ₴</s><strong>8 499 ₴</strong><button class="buy">Купити</button></article>
+            <article><div class="pic"><img src="headphones.jpg" alt="AirPods"></div><h3>AirPods</h3><s>1 899 ₴</s><strong>1 299 ₴</strong><button class="buy">Купити</button></article>
+            <article><div class="pic"><img src="station.jpg" alt="Зарядна станція Bluetti Premium 100"></div><h3>Зарядна станція Bluetti Premium 100</h3><s>29 999 ₴</s><strong>24 999 ₴</strong><button class="buy">Купити</button></article>
+            <article><div class="pic"><img src="watch.jpg" alt="Apple Watch SE"></div><h3>Apple Watch SE</h3><s>3 499 ₴</s><strong>2 799 ₴</strong><button class="buy">Купити</button></article>
+        </div>
+    </main>
+</div>
+<footer>Навчальний проєкт, лабораторна робота № 3</footer>
+<script>
+    let n = 0;
+    document.querySelectorAll('.buy').forEach(function (b) {
+        b.addEventListener('click', function () {
+            document.getElementById('count').textContent = ++n;
+        });
+    });
+</script>
+</body>
+</html>
