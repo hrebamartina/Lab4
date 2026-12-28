@@ -1,55 +1,302 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>TechDim: інтернет-магазин</title>
-    <link rel="icon" type="image/jpeg" href="logo.jpg">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="topline">Новорічний розпродаж: знижки до 30%</div>
-<header>
-    <a class="logo" href="#"><img src="logo.jpg" alt="TechDim">TechDim</a>
-    <input type="search" placeholder="Я шукаю...">
-    <button>Знайти</button>
-    <span>Кошик: <b id="count">0</b></span>
-</header>
-<div class="page">
-    <aside>
+    <link rel="icon" type="image/jpeg" href="logo.jpg" />
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css" />
+    <link rel="stylesheet" href="unitegallery/css/unite-gallery.css" />
+    <link rel="stylesheet" href="unitegallery/themes/video/skin-right-thumb.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="topline">Новорічний розпродаж: знижки до 30%</div>
+    <header>
+      <a class="logo" href="#"><img src="logo.jpg" alt="TechDim" />TechDim</a>
+      <input type="search" placeholder="Я шукаю..." />
+      <button>Знайти</button>
+      <span>Кошик: <b id="count">0</b></span>
+    </header>
+
+    <section class="informers" aria-label="Інформери">
+      <article class="informer" id="weather-box">
+        <h2>Погода у Львові</h2>
+        <p class="informer-value" id="weather-temp">Завантаження...</p>
+        <p class="informer-meta" id="weather-desc">Отримуємо дані Open-Meteo</p>
+      </article>
+      <article class="informer" id="currency-box">
+        <h2>Курс валют НБУ</h2>
+        <p class="informer-value" id="currency-usd">USD: ...</p>
+        <p class="informer-meta" id="currency-eur">EUR: ...</p>
+      </article>
+      <article class="informer" id="clock-box">
+        <h2>Годинник</h2>
+        <p class="informer-value" id="clock-time">00:00:00</p>
+        <p class="informer-meta" id="clock-date">Київський час</p>
+      </article>
+    </section>
+
+    <div class="page">
+      <aside>
         <nav>
-            <a href="#">Ноутбуки та комп’ютери</a>
-            <a href="#">Смартфони</a>
-            <a href="#">Товари для геймерів</a>
-            <a href="#">Побутова техніка</a>
-            <a href="#">Товари для дому</a>
-            <a href="#">Спорт і захоплення</a>
+          <a href="#">Ноутбуки та комп’ютери</a>
+          <a href="#">Смартфони</a>
+          <a href="#">Товари для геймерів</a>
+          <a href="#">Побутова техніка</a>
+          <a href="#">Товари для дому</a>
+          <a href="#">Спорт і захоплення</a>
         </nav>
-    </aside>
-    <main>
+      </aside>
+      <main>
         <section class="banner">
-            <h1>Зимові пропозиції</h1>
-            <p>Купуйте частинами та заощаджуйте</p>
+          <h1>Зимові пропозиції</h1>
+          <p>Купуйте частинами та заощаджуйте</p>
         </section>
+
         <h2>Найкращі пропозиції для вас</h2>
         <div class="cards">
-            <article><div class="pic"><img src="laptop.jpg" alt="Lenovo IdeaPad Slim 15.6&quot;"></div><h3>Lenovo IdeaPad Slim 15.6"</h3><s>27 999 ₴</s><strong>23 999 ₴</strong><button class="buy">Купити</button></article>
-            <article><div class="pic"><img src="phone-ultra.jpg" alt="Samsung Galaxy S26 Ultra"></div><h3>Samsung Galaxy S26 Ultra</h3><s>54 999 ₴</s><strong>49 999 ₴</strong><button class="buy">Купити</button></article>
-            <article><div class="pic"><img src="phone-a07.jpg" alt="Samsung Galaxy A07"></div><h3>Samsung Galaxy A07</h3><s>9 999 ₴</s><strong>8 499 ₴</strong><button class="buy">Купити</button></article>
-            <article><div class="pic"><img src="headphones.jpg" alt="AirPods"></div><h3>AirPods</h3><s>1 899 ₴</s><strong>1 299 ₴</strong><button class="buy">Купити</button></article>
-            <article><div class="pic"><img src="station.jpg" alt="Зарядна станція Bluetti Premium 100"></div><h3>Зарядна станція Bluetti Premium 100</h3><s>29 999 ₴</s><strong>24 999 ₴</strong><button class="buy">Купити</button></article>
-            <article><div class="pic"><img src="watch.jpg" alt="Apple Watch SE"></div><h3>Apple Watch SE</h3><s>3 499 ₴</s><strong>2 799 ₴</strong><button class="buy">Купити</button></article>
+          <article>
+            <div class="pic">
+              <img src="laptop.jpg" alt='Lenovo IdeaPad Slim 15.6"' />
+            </div>
+            <h3>Lenovo IdeaPad Slim 15.6"</h3>
+            <s>27 999 ₴</s><strong>23 999 ₴</strong
+            ><button class="buy">Купити</button>
+          </article>
+          <article>
+            <div class="pic">
+              <img src="phone-ultra.jpg" alt="Samsung Galaxy S26 Ultra" />
+            </div>
+            <h3>Samsung Galaxy S26 Ultra</h3>
+            <s>54 999 ₴</s><strong>49 999 ₴</strong
+            ><button class="buy">Купити</button>
+          </article>
+          <article>
+            <div class="pic">
+              <img src="phone-a07.jpg" alt="Samsung Galaxy A07" />
+            </div>
+            <h3>Samsung Galaxy A07</h3>
+            <s>9 999 ₴</s><strong>8 499 ₴</strong
+            ><button class="buy">Купити</button>
+          </article>
+          <article>
+            <div class="pic"><img src="headphones.jpg" alt="AirPods" /></div>
+            <h3>AirPods</h3>
+            <s>1 899 ₴</s><strong>1 299 ₴</strong
+            ><button class="buy">Купити</button>
+          </article>
+          <article>
+            <div class="pic">
+              <img
+                src="station.jpg"
+                alt="Зарядна станція Bluetti Premium 100"
+              />
+            </div>
+            <h3>Зарядна станція Bluetti Premium 100</h3>
+            <s>29 999 ₴</s><strong>24 999 ₴</strong
+            ><button class="buy">Купити</button>
+          </article>
+          <article>
+            <div class="pic"><img src="watch.jpg" alt="Apple Watch SE" /></div>
+            <h3>Apple Watch SE</h3>
+            <s>3 499 ₴</s><strong>2 799 ₴</strong
+            ><button class="buy">Купити</button>
+          </article>
         </div>
-    </main>
-</div>
-<footer>Навчальний проєкт, лабораторна робота № 3</footer>
-<script>
-    let n = 0;
-    document.querySelectorAll('.buy').forEach(function (b) {
-        b.addEventListener('click', function () {
-            document.getElementById('count').textContent = ++n;
-        });
-    });
-</script>
-</body>
+
+        <section class="panel">
+          <h2>Інформація для покупців</h2>
+          <div id="tabs">
+            <ul>
+              <li><a href="#tabs-about">Про магазин</a></li>
+              <li><a href="#tabs-delivery">Доставка</a></li>
+              <li><a href="#tabs-payment">Оплата</a></li>
+            </ul>
+            <div id="tabs-about">
+              <p>
+                TechDim — навчальний інтернет-магазин електроніки. У каталозі
+                зібрані ноутбуки, смартфони, аксесуари та техніка для дому.
+              </p>
+            </div>
+            <div id="tabs-delivery">
+              <p>
+                Доставляємо Новою поштою та кур’єром по Львову. Відправлення
+                замовлень відбувається щодня, крім неділі.
+              </p>
+            </div>
+            <div id="tabs-payment">
+              <p>
+                Оплата карткою онлайн, післяплатою або частинами. Для юридичних
+                осіб доступний безготівковий розрахунок.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Поширені запитання</h2>
+          <div id="accordion">
+            <h3>Чи є гарантія на товари?</h3>
+            <div>
+              <p>
+                Так, на всю техніку діє офіційна гарантія виробника від 12
+                місяців.
+              </p>
+            </div>
+            <h3>Чи можна повернути товар?</h3>
+            <div>
+              <p>
+                Повернення можливе протягом 14 днів, якщо збережено комплектацію
+                та товарний вигляд.
+              </p>
+            </div>
+            <h3>Як дізнатися статус замовлення?</h3>
+            <div>
+              <p>
+                Після відправлення ви отримаєте номер накладної в SMS або на
+                електронну пошту.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel delivery-date">
+          <h2>Бажана дата доставки</h2>
+          <p>Оберіть зручний день у календарі:</p>
+          <label for="datepicker">Дата:</label>
+          <input type="text" id="datepicker" placeholder="дд.мм.рррр" />
+          <p class="informer-meta" id="delivery-hint">Дату ще не обрано.</p>
+        </section>
+
+        <section class="panel">
+          <h2>Фотогалерея товарів</h2>
+          <p>Натисніть на фото, щоб переглянути збільшене зображення.</p>
+          <div id="gallery-photos" style="display: none">
+            <img
+              alt="Lenovo IdeaPad Slim"
+              src="laptop.jpg"
+              data-image="laptop.jpg"
+              data-description="Lenovo IdeaPad Slim 15.6 дюйма"
+            />
+            <img
+              alt="Samsung Galaxy S26 Ultra"
+              src="phone-ultra.jpg"
+              data-image="phone-ultra.jpg"
+              data-description="Samsung Galaxy S26 Ultra"
+            />
+            <img
+              alt="Samsung Galaxy A07"
+              src="phone-a07.jpg"
+              data-image="phone-a07.jpg"
+              data-description="Samsung Galaxy A07"
+            />
+            <img
+              alt="AirPods"
+              src="headphones.jpg"
+              data-image="headphones.jpg"
+              data-description="Бездротові навушники AirPods"
+            />
+            <img
+              alt="Bluetti Premium 100"
+              src="station.jpg"
+              data-image="station.jpg"
+              data-description="Зарядна станція Bluetti Premium 100"
+            />
+            <img
+              alt="Apple Watch SE"
+              src="watch.jpg"
+              data-image="watch.jpg"
+              data-description="Apple Watch SE"
+            />
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Слайдер фотографій</h2>
+          <div id="gallery-slider" style="display: none">
+            <img
+              alt="Lenovo IdeaPad Slim"
+              src="laptop.jpg"
+              data-image="laptop.jpg"
+              data-description="Lenovo IdeaPad Slim"
+            />
+            <img
+              alt="Samsung Galaxy S26 Ultra"
+              src="phone-ultra.jpg"
+              data-image="phone-ultra.jpg"
+              data-description="Samsung Galaxy S26 Ultra"
+            />
+            <img
+              alt="AirPods"
+              src="headphones.jpg"
+              data-image="headphones.jpg"
+              data-description="AirPods"
+            />
+            <img
+              alt="Apple Watch SE"
+              src="watch.jpg"
+              data-image="watch.jpg"
+              data-description="Apple Watch SE"
+            />
+            <img
+              alt="Bluetti Premium 100"
+              src="station.jpg"
+              data-image="station.jpg"
+              data-description="Bluetti Premium 100"
+            />
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Слайдер відеоматеріалів</h2>
+          <div id="gallery-video" style="display: none">
+            <img
+              alt="Демонстраційне відео 1"
+              src="laptop.jpg"
+              data-type="html5video"
+              data-image="laptop.jpg"
+              data-videomp4="videos/flower.mp4"
+              data-description="Демонстраційний відеоролик для слайдера"
+            />
+            <img
+              alt="Демонстраційне відео 2"
+              src="phone-ultra.jpg"
+              data-type="html5video"
+              data-image="phone-ultra.jpg"
+              data-videomp4="videos/bbb.mp4"
+              data-description="Другий демонстраційний відеоролик"
+            />
+            <img
+              alt="Демонстраційне відео 3"
+              src="watch.jpg"
+              data-type="html5video"
+              data-image="watch.jpg"
+              data-videomp4="videos/movie.mp4"
+              data-description="Третій демонстраційний відеоролик"
+            />
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <p>Ми в соціальних мережах</p>
+      <div class="socials">
+        <a class="social facebook" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a class="social twitter" href="https://twitter.com/" target="_blank" rel="noopener noreferrer">Twitter</a>
+        <a class="social instagram" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a class="social pinterest" href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+      </div>
+      <p>Навчальний проєкт, лабораторна робота № 4</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <script src="unitegallery/js/unitegallery.min.js"></script>
+    <script src="unitegallery/themes/tiles/ug-theme-tiles.js"></script>
+    <script src="unitegallery/themes/slider/ug-theme-slider.js"></script>
+    <script src="unitegallery/themes/video/ug-theme-video.js"></script>
+    <script src="script.js"></script>
+  </body>
 </html>
